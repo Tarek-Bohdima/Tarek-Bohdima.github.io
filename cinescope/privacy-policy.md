@@ -4,13 +4,17 @@ title: CineScope privacy policy
 
 # CineScope privacy policy
 
-_Last updated: 10 December 2026_
+_Last updated: 13 December 2026_
 
 CineScope is an Android app for discovering movies. This policy explains what happens to your data when you use it.
 
 ## What CineScope collects
 
-Nothing. CineScope has no accounts, no sign-in, no ads, no analytics and no crash reporting. The developer does not receive, store or share any information about you.
+CineScope has no accounts, no sign-in, no ads and no analytics. The only information the developer receives is crash reports.
+
+## Crash reports
+
+If the app crashes, it sends a report to Firebase Crashlytics, a Google service, so the problem can be fixed. A report holds what went wrong in the app, your device model, the Android and app versions, and a random identifier for this installation; nothing from your library and nothing that identifies you. Google keeps reports for 90 days. You can turn them off in Settings → Privacy → Send crash reports. [Firebase privacy information](https://firebase.google.com/support/privacy)
 
 ## What stays on your device
 
